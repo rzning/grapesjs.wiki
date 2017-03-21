@@ -1,5 +1,10 @@
 ## 新建 DOM 组件命令 CreateComponent
 
+```
+commands/view/CreateComponent.js
+```
+
+****
 
 在 `ButtonView.updateActive()` 方法中触发了命令的执行。
 
