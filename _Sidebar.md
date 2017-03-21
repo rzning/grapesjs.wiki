@@ -1,3 +1,14 @@
+#### 源码结构分析
+
+- Commands 命令管理模块
+  - [模块结构](https://github.com/rzning/grapesjs/wiki/dev-cmd-Guide)
+  - [主文件](https://github.com/rzning/grapesjs/wiki/dev-cmd-Mainfile)
+  - [默认命令选项](https://github.com/rzning/grapesjs/wiki/dev-cmd-DefaultCommand)
+  - 命令列表
+    - [CommandAbstract](https://github.com/rzning/grapesjs/wiki/dev-cmd-DefaultCommand)
+    - [CreateComponent](https://github.com/rzning/grapesjs/wiki/dev-cmd-CreateComponent)
+    - [SelectComponent](https://github.com/rzning/grapesjs/wiki/dev-cmd-SelectComponent)
+
 <p align="center"><img src="https://raw.githubusercontent.com/artf/grapesjs/gh-pages/img/grapesjs-logo-2.png" alt="GrapesJS" align="center"/></p>
 
 #### Official Wiki Reference
