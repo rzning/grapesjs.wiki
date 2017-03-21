@@ -3,7 +3,7 @@
 ## Contents
 
 Documentation is still in progress and not yet complete
-- 文档正在进行中，并没有完成
+- 文档正在完善中，并未完成
 
 
 
